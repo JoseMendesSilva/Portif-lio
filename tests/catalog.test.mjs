@@ -13,7 +13,10 @@ test('IDs únicos e páginas e metadados existentes',()=>{
 test('home pré-renderizada e sitemap contêm todos os projetos',()=>{
  for(const p of projects){assert.ok(home.includes(`href="${p.url}"`),p.id);assert.ok(sitemap.includes(`/projects/${p.id}/`),p.id);}
 });
-test('JavaScript preserva renderização dinâmica sem injetar HTML inseguro',()=>{
+test('apenas o build renderiza os cartões, sem substituição no navegador',()=>{
  const js=fs.readFileSync(path.join(root,'assets/site.js'),'utf8');
- assert.ok(js.includes("fetch('projects.json'"));assert.ok(js.includes('replaceChildren(fragment)'));assert.ok(!js.includes('innerHTML'));
+ assert.ok(!js.includes("fetch('projects.json'"));
+ assert.ok(!js.includes('replaceChildren(fragment)'));
+ assert.ok(!js.includes('innerHTML'));
+ for(const p of projects) assert.equal(home.split(`href="${p.url}"`).length-1,1,p.id);
 });
