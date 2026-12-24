@@ -1,0 +1,33 @@
+services:
+  site:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.analytics
+    restart: unless-stopped
+    depends_on:
+      analytics:
+        condition: service_healthy
+    # Set Dokploy domain to service "site", container port 80.
+    networks: [portfolio]
+  analytics:
+    build:
+      context: .
+      dockerfile: analytics/Dockerfile
+    restart: unless-stopped
+    environment:
+      ANALYTICS_DB: /data/analytics.sqlite3
+      SITE_ORIGIN: https://josemendes.dev.br
+      ANALYTICS_USER: ${ANALYTICS_USER:-admin}
+      ANALYTICS_PASSWORD: ${ANALYTICS_PASSWORD:?Define a strong ANALYTICS_PASSWORD in Dokploy}
+    volumes:
+      - analytics-data:/data
+    networks: [portfolio]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health',timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+volumes:
+  analytics-data:
+networks:
+  portfolio:
