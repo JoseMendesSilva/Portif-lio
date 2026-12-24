@@ -1,0 +1,21 @@
+{
+  "revision": "build-local",
+  "projectCount": 15,
+  "projectIds": [
+    "athena",
+    "athena-chat",
+    "enniacode",
+    "fleet-management",
+    "jms-authenticator",
+    "jms-bootstrap",
+    "jms-cftv-manager",
+    "jms-docs",
+    "jms-identity",
+    "jms-licensing",
+    "jms-mail-client",
+    "jms-mail-server",
+    "jms-platform-services",
+    "jmsautomapper",
+    "pdv-basico"
+  ]
+}

@@ -35,3 +35,13 @@ const urls=[base+'/',...entries.map(p=>base+'/'+p.url)];
 fs.writeFileSync(path.join(root,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>`  <url><loc>${esc(u)}</loc></url>`).join('\n')+'\n</urlset>\n');
 fs.writeFileSync(path.join(root,'robots.txt'),`User-agent: *\nAllow: /\nSitemap: ${base}/sitemap.xml\n`);
 console.log(`Catálogo: ${entries.length} projetos; páginas, home e sitemap atualizados.`);
+
+// Validação obrigatória: todos os projetos devem estar na Home gerada e no sitemap.
+const generatedHome=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const generatedSitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
+for(const project of entries){
+ if(!generatedHome.includes(`href="${project.url}"`)) throw Error(`Home sem cartão: ${project.id}`);
+ if(!generatedSitemap.includes(`${base}/${project.url}`)) throw Error(`Sitemap sem projeto: ${project.id}`);
+}
+const revision=process.env.GIT_COMMIT_SHA || process.env.COMMIT_SHA || 'build-local';
+fs.writeFileSync(path.join(root,'build-info.json'),JSON.stringify({revision,projectCount:entries.length,projectIds:entries.map(p=>p.id)},null,2)+'\n');
