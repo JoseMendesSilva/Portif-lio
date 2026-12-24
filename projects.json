@@ -48,5 +48,95 @@
     "status": "Alpha / em homologação",
     "summary": "Biblioteca .NET de mapeamento com configuração fluente, expression trees, DI, coleções e IQueryable.",
     "url": "projects/jmsautomapper/"
+  },
+  {
+    "id": "jms-identity",
+    "workingName": "JMS Identity",
+    "publicName": null,
+    "nameStatus": "working",
+    "category": "Identidade / IAM",
+    "status": "Implementado / publicação em validação",
+    "summary": "Serviço de identidade e autenticação centralizada para aplicações e integrações.",
+    "url": "projects/jms-identity/"
+  },
+  {
+    "id": "jms-mail-server",
+    "workingName": "JMS Mail Server",
+    "publicName": null,
+    "nameStatus": "working",
+    "category": "Mensageria / E-mail",
+    "status": "Implantado / entregabilidade em estabilização",
+    "summary": "Servidor próprio de e-mail com protocolos padrão e foco em segurança e entregabilidade.",
+    "url": "projects/jms-mail-server/"
+  },
+  {
+    "id": "jms-mail-client",
+    "workingName": "JMS Mail Client",
+    "publicName": null,
+    "nameStatus": "working",
+    "category": "Mensageria / Cliente",
+    "status": "Em desenvolvimento / validação",
+    "summary": "Cliente de e-mail associado ao ecossistema JMS, com evolução funcional em andamento.",
+    "url": "projects/jms-mail-client/"
+  },
+  {
+    "id": "jms-cftv-manager",
+    "workingName": "JMS CFTV Manager",
+    "publicName": null,
+    "nameStatus": "working",
+    "category": "CFTV / Vídeo IP",
+    "status": "MVP 0.1.0 / testes e correções",
+    "summary": "Gerenciamento independente de câmeras IP, DVRs e NVRs multimarcas.",
+    "url": "projects/jms-cftv-manager/"
+  },
+  {
+    "id": "jms-licensing",
+    "workingName": "JMS Licensing",
+    "publicName": null,
+    "nameStatus": "working",
+    "category": "Licenciamento",
+    "status": "Em implementação / homologação",
+    "summary": "Serviço de licenciamento de produtos e validação de direitos de uso.",
+    "url": "projects/jms-licensing/"
+  },
+  {
+    "id": "pdv-basico",
+    "workingName": "PDV Básico",
+    "publicName": null,
+    "nameStatus": "working",
+    "category": "Comércio / PDV",
+    "status": "Em testes / estabilização",
+    "summary": "Solução de ponto de venda em evolução.",
+    "url": "projects/pdv-basico/"
+  },
+  {
+    "id": "jms-bootstrap",
+    "workingName": "JMS Bootstrap",
+    "publicName": null,
+    "nameStatus": "working",
+    "category": "UI / Componentes",
+    "status": "Em testes / estabilização",
+    "summary": "Projeto de componentes e interfaces Bootstrap do ecossistema JMS.",
+    "url": "projects/jms-bootstrap/"
+  },
+  {
+    "id": "jms-docs",
+    "workingName": "JMS Docs",
+    "publicName": null,
+    "nameStatus": "working",
+    "category": "Documentação / Portal",
+    "status": "Publicado / evolução e homologação",
+    "summary": "Portal de documentação e catálogo público de arquivos e downloads.",
+    "url": "projects/jms-docs/"
+  },
+  {
+    "id": "athena-chat",
+    "workingName": "Athena Chat",
+    "publicName": null,
+    "nameStatus": "working",
+    "category": "IA / Chat",
+    "status": "Em execução no servidor / melhorias e testes",
+    "summary": "Interface de conversação do ecossistema Athena, implantada e em aperfeiçoamento.",
+    "url": "projects/athena-chat/"
   }
 ]

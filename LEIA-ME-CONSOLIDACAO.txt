@@ -1,0 +1,9 @@
+PORTFÓLIO CONSOLIDADO — 24/12/2026
+
+Base: portfolio-v2-final.zip, preservando os arquivos originais (exceto .git).
+Adições: 9 páginas do pacote JMS-Portfolio-9-Novos-Projetos.zip.
+Catálogo projects.json: 14 entradas, sem duplicações.
+
+Para publicar: extraia o conteúdo deste ZIP na raiz do repositório Portif-lio; confira as alterações e faça commit/push. A pasta .git não é incluída para evitar sobrescrever histórico local.
+
+As informações de status das páginas não representam nova homologação.
