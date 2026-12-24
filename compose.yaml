@@ -1,0 +1,19 @@
+# Uma unica aplicacao, um unico servico e um volume persistente gerenciado pelo Docker.
+# O volume e criado automaticamente na primeira publicacao e reutilizado nas seguintes.
+services:
+  portfolio:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    environment:
+      ANALYTICS_DB: /data/analytics.sqlite3
+      ANALYTICS_USER: ${ANALYTICS_USER:-admin}
+      ANALYTICS_PASSWORD: ${ANALYTICS_PASSWORD:?Defina ANALYTICS_PASSWORD no ambiente do Dokploy}
+      SITE_ORIGIN: ${SITE_ORIGIN:-https://josemendes.dev.br}
+    volumes:
+      - portfolio_analytics_data:/data
+    # Nao publica portas no host. Vincular dominio existente ao servico portfolio:80 no Dokploy.
+volumes:
+  portfolio_analytics_data:
+    name: portfolio_analytics_data
