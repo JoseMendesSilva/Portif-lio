@@ -1,0 +1,9 @@
+{
+  "id": "fleet-management",
+  "workingName": "Fleet Management System",
+  "publicName": null,
+  "nameStatus": "working",
+  "category": "IoT / GPS",
+  "status": "Implementado / em homologação",
+  "summary": "Gestão e rastreamento de frotas com GPS, mensageria, PostGIS, mapas e atualização em tempo real."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "jms-identity",
+  "workingName": "JMS Identity",
+  "publicName": null,
+  "nameStatus": "working",
+  "category": "Identidade / IAM",
+  "status": "Implementado / publicação em validação",
+  "summary": "Serviço de identidade e autenticação centralizada para aplicações e integrações."
+}

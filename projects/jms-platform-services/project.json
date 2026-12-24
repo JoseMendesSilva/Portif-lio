@@ -1,0 +1,9 @@
+{
+  "id": "jms-platform-services",
+  "workingName": "JMS Platform Services",
+  "publicName": null,
+  "nameStatus": "working",
+  "category": "Plataforma",
+  "status": "Código principal implementado",
+  "summary": "Plataforma para autenticação, clientes, assinaturas, licenciamento, cobrança, auditoria e SDK."
+}

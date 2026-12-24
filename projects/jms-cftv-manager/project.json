@@ -1,0 +1,9 @@
+{
+  "id": "jms-cftv-manager",
+  "workingName": "JMS CFTV Manager",
+  "publicName": null,
+  "nameStatus": "working",
+  "category": "CFTV / Vídeo IP",
+  "status": "MVP 0.1.0 / testes e correções",
+  "summary": "Gerenciamento independente de câmeras IP, DVRs e NVRs multimarcas."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "jms-mail-client",
+  "workingName": "JMS Mail Client",
+  "publicName": null,
+  "nameStatus": "working",
+  "category": "Mensageria / Cliente",
+  "status": "Em desenvolvimento / validação",
+  "summary": "Cliente de e-mail associado ao ecossistema JMS, com evolução funcional em andamento."
+}

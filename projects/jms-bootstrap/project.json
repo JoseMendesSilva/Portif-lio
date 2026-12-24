@@ -1,0 +1,9 @@
+{
+  "id": "jms-bootstrap",
+  "workingName": "JMS Bootstrap",
+  "publicName": null,
+  "nameStatus": "working",
+  "category": "UI / Componentes",
+  "status": "Em testes / estabilização",
+  "summary": "Projeto de componentes e interfaces Bootstrap do ecossistema JMS."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "enniacode",
+  "workingName": "EnniaCode",
+  "publicName": null,
+  "nameStatus": "working",
+  "category": "Agentes / MCP",
+  "status": "Implementado / homologação parcial",
+  "summary": "Ambiente de engenharia assistida por IA com planejamento MCP, runtime governado, diffs, testes e Git."
+}

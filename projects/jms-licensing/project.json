@@ -1,0 +1,9 @@
+{
+  "id": "jms-licensing",
+  "workingName": "JMS Licensing",
+  "publicName": null,
+  "nameStatus": "working",
+  "category": "Licenciamento",
+  "status": "Em implementação / homologação",
+  "summary": "Serviço de licenciamento de produtos e validação de direitos de uso."
+}

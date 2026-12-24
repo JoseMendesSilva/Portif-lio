@@ -1,0 +1,9 @@
+{
+  "id": "athena",
+  "workingName": "Athena",
+  "publicName": null,
+  "nameStatus": "working",
+  "category": "IA",
+  "status": "Implementado / em homologação",
+  "summary": "Plataforma modular de IA com agentes, memória, RAG, modelos locais e observabilidade."
+}

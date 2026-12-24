@@ -1,0 +1,9 @@
+{
+  "id": "jms-mail-server",
+  "workingName": "JMS Mail Server",
+  "publicName": null,
+  "nameStatus": "working",
+  "category": "Mensageria / E-mail",
+  "status": "Implantado / entregabilidade em estabilização",
+  "summary": "Servidor próprio de e-mail com protocolos padrão e foco em segurança e entregabilidade."
+}

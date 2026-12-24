@@ -1,0 +1,9 @@
+{
+  "id": "athena-chat",
+  "workingName": "Athena Chat",
+  "publicName": null,
+  "nameStatus": "working",
+  "category": "IA / Chat",
+  "status": "Em execução no servidor / melhorias e testes",
+  "summary": "Interface de conversação do ecossistema Athena, implantada e em aperfeiçoamento."
+}

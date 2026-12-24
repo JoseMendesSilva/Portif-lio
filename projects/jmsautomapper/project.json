@@ -1,0 +1,9 @@
+{
+  "id": "jmsautomapper",
+  "workingName": "JMSAutoMapper",
+  "publicName": null,
+  "nameStatus": "working",
+  "category": "Biblioteca .NET",
+  "status": "Alpha / em homologação",
+  "summary": "Biblioteca .NET de mapeamento com configuração fluente, expression trees, DI, coleções e IQueryable."
+}
