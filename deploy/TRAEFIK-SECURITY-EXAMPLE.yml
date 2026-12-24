@@ -1,0 +1,14 @@
+# MODELO: adaptar aos routers existentes; NÃO aplicar automaticamente.
+# HSTS somente após confirmar HTTPS válido em todos os subdomínios relevantes.
+http:
+  middlewares:
+    portfolio-security-headers:
+      headers:
+        contentTypeNosniff: true
+        frameDeny: true
+        referrerPolicy: strict-origin-when-cross-origin
+        stsSeconds: 31536000
+        stsIncludeSubdomains: false
+        customResponseHeaders:
+          Permissions-Policy: "camera=(), microphone=(), geolocation=()"
+          # CSP precisa ser testada em staging antes de habilitar em produção.

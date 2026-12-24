@@ -1,1 +1,19 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://josemendes.dev.br/</loc></url><url><loc>https://josemendes.dev.br/projects/athena/</loc></url><url><loc>https://josemendes.dev.br/projects/enniacode/</loc></url><url><loc>https://josemendes.dev.br/projects/fleet-management/</loc></url><url><loc>https://josemendes.dev.br/projects/jms-platform-services/</loc></url><url><loc>https://josemendes.dev.br/projects/jmsautomapper/</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://josemendes.dev.br/</loc></url>
+  <url><loc>https://josemendes.dev.br/projects/athena/</loc></url>
+  <url><loc>https://josemendes.dev.br/projects/enniacode/</loc></url>
+  <url><loc>https://josemendes.dev.br/projects/fleet-management/</loc></url>
+  <url><loc>https://josemendes.dev.br/projects/jms-platform-services/</loc></url>
+  <url><loc>https://josemendes.dev.br/projects/jmsautomapper/</loc></url>
+  <url><loc>https://josemendes.dev.br/projects/jms-identity/</loc></url>
+  <url><loc>https://josemendes.dev.br/projects/jms-mail-server/</loc></url>
+  <url><loc>https://josemendes.dev.br/projects/jms-mail-client/</loc></url>
+  <url><loc>https://josemendes.dev.br/projects/jms-cftv-manager/</loc></url>
+  <url><loc>https://josemendes.dev.br/projects/jms-licensing/</loc></url>
+  <url><loc>https://josemendes.dev.br/projects/pdv-basico/</loc></url>
+  <url><loc>https://josemendes.dev.br/projects/jms-bootstrap/</loc></url>
+  <url><loc>https://josemendes.dev.br/projects/jms-docs/</loc></url>
+  <url><loc>https://josemendes.dev.br/projects/athena-chat/</loc></url>
+  <url><loc>https://josemendes.dev.br/projects/jms-authenticator/</loc></url>
+</urlset>

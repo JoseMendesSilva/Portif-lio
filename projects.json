@@ -138,5 +138,15 @@
     "status": "Em execução no servidor / melhorias e testes",
     "summary": "Interface de conversação do ecossistema Athena, implantada e em aperfeiçoamento.",
     "url": "projects/athena-chat/"
+  },
+  {
+    "id": "jms-authenticator",
+    "workingName": "JMS Authenticator",
+    "publicName": null,
+    "nameStatus": "working",
+    "category": "Segurança / Autenticação",
+    "status": "Em uso / evolução",
+    "summary": "Solução de autenticação utilizada em operações reais, incluindo fluxo de acesso ao Git; funcionalidades e protocolos adicionais sujeitos a confirmação.",
+    "url": "projects/jms-authenticator/"
   }
 ]
